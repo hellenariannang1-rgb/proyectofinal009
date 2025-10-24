@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Votación de Rosas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌹 Votación de Rosas</h1>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar tipo de rosa...">
+            <button id="loginBtn">Login</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="plato">
+            <h2>Rosa Roja</h2>
+            <img src="rosarojaj.webp" alt="Rosa roja">
+            <p>La clásica rosa del amor y la pasión. Elegante y atemporal.</p>
+            <button class="like-btn" onclick="addVote(0)">❤️ 0 votos</button>
+        </section>
+
+        <section class="plato">
+            <h2>Rosa Blanca</h2>
+            <img src="rosablancajpg.jpg" alt="Rosa blanca">
+            <p>Símbolo de pureza, paz y elegancia. Ideal para ocasiones especiales.</p>
+            <button class="like-btn" onclick="addVote(1)">❤️ 0 votos</button>
+        </section>
+
+        <section class="plato">
+            <h2>Rosa Rosada</h2>
+            <img src="rosa rosada jpg.webp" alt="Rosa rosada">
+            <p>Representa dulzura, cariño y admiración. Perfecta para regalar.</p>
+            <button class="like-btn" onclick="addVote(2)">❤️ 0 votos</button>
+        </section>
+
+        <aside>
+            <h3>📊 Resultado</h3>
+            <p id="resultado">Aún no hay votos.</p>
+            <button id="resetBtn" onclick="resetVotes()">Reiniciar Votación</button>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
